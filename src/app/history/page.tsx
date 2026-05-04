@@ -2,6 +2,7 @@ import Link from "next/link";
 import { mockCalorieTrackingHistory } from "../utils/mockData";
 import { CalorieTrackingHistory } from "../utils/types";
 import { calculateCalories } from "../utils/UtilFunctions";
+// TODO: display years, months, days in history for user selection
 
 export default function History() {
     return (
